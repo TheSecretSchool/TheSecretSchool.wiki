@@ -1,0 +1,8 @@
+The microchip that is used is MCP3004 or MCP3008. The difference is only in the number of inputs. Here is the datasheet: [[https://www.adafruit.com/datasheets/MCP3008.pdf]]
+In my understanding, any type of MCP microchip is OK.
+
+Useful Youtube tutorial: [[https://www.youtube.com/watch?v=oW0mTwFck_c]].
+
+Also, useful tutorial from Adafruit.com (although the first one is more elaborate): [[https://learn.adafruit.com/downloads/pdf/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi.pdf]]
+
+Actually, I have done most of the setup, except for the part that you actually connect the chip.
