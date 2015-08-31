@@ -1,14 +1,16 @@
 
-* The TiddlyWiki pages (Contents)
-
-Explain here what it does
-
-** Subfolder of tiddlywiki folder
-
-Explain about the subfolder
-
-*** File x
-
-explain about the file
-
-Folder 2
+* /home/pi/Dev/ (Contents)
+** TheSecretSchool/
+*** sc-kubik/webosc/
+- config.json
+- index.js
+**** public/
+- index.html
+***** PhotosGeorgia
+****** georgia-web-selected
+****** georgia-web-selected-thumbnails
+***** js/
+- tiddlySocket.js
+- socket.io.js
+***** videos/
+***** georgia-mp3-cut/
