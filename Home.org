@@ -4,3 +4,5 @@
 - [[folders-and-files][Folders and Files]]
 
 * Functionality
+
+- [[RaspberryPi-GPIO-pins-read-Analog-Input][RPI GPIO Pin config]]
