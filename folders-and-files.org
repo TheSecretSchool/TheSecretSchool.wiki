@@ -79,3 +79,5 @@ The main Node.js server. Here are the functions that connect the TiddlyWiki page
 
 ** /home/pi/.config/SuperCollider
   SuperCollider files.
+
+** tw-modules : =/usr/local/lib/node_modules/tiddlywiki/core/modules/widgets/=
