@@ -6,11 +6,11 @@ There are two sources for the website's pages:
 2. The folder containing the files that create the chat page of PirateBox: =/home/pi/Dev/TheSecretSchool/piratebox/=
 
 * List of folders and files
-** =/home/pi/Dev/=
+** devhome : =/home/pi/Dev/=
   
 Contains all source code except for TiddlyWiki customized js functions. 
 
-*** TheSecretSchool/
+*** =<devhome>/TheSecretSchool/=
 
 Main folder of the SecretSchool.  Contains: 
 
@@ -23,18 +23,18 @@ Performigrations folder: Source of Performigrations TiddlyWiki.  Some Tiddlers o
 
 Files containing notes. 
 
-**** sc-kubik/webosc/
+**** webosc: =<devhome>sc-kubik/webosc/=
 
 Main Server folder.  Contains JavaScript files for running OSC on Node.js 
 
-***** config.json
+***** =<webosc>/config.json=
 
 A .json file holding the OSC and HTTP ports that are used. This file is loaded in =index.js=
 
-***** index.js
+***** =<webosc>index.js=
 
 The main Node.js server. Here are the functions that connect the TiddlyWiki page with SuperCollider and vice versa.
-***** public/
+***** public: =<webosc>/public/=
      HTML, JavaScript and content material.
 ****** index.html
       The home page (rendered tiddlywiki page)
@@ -69,7 +69,7 @@ The main Node.js server. Here are the functions that connect the TiddlyWiki page
 ****** chat.js
       Handling of the chat form. We added functionality to receive and decode the URL parameters passed from TiddlyWiki links.
 ***** incoming/
-     Uploaded files.
+     Uploaded files. 
 *** secretschoolwiki/
    Un-rendered version of the SecretSchool web page.
 **** index.html
