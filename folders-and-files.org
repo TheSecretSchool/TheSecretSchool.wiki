@@ -81,3 +81,8 @@ The main Node.js server. Here are the functions that connect the TiddlyWiki page
   SuperCollider files.
 
 ** tw-modules : =/usr/local/lib/node_modules/tiddlywiki/core/modules/widgets/=
+
+Files customized for The Secret School are: 
+
+- =action-navigate2.js=
+- =action-socketSend.js=
