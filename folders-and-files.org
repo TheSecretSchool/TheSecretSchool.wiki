@@ -1,8 +1,16 @@
-* =/home/pi/Dev/=
+* Intro
+
+There are two sources for the website's pages:
+
+1. The rendered TiddlyWiki: =/home/pi/Dev/TheSecretSchool/sc-kubik/webosc/public/index.html=
+2. The folder containing the files that create the chat page of PirateBox: =/home/pi/Dev/TheSecretSchool/piratebox/=
+
+* List of folders and files
+** =/home/pi/Dev/=
   
 Contains all source code except for TiddlyWiki customized js functions. 
 
-** TheSecretSchool/
+*** TheSecretSchool/
 
 Main folder of the SecretSchool.  Contains: 
 
@@ -15,59 +23,59 @@ Performigrations folder: Source of Performigrations TiddlyWiki.  Some Tiddlers o
 
 Files containing notes. 
 
-*** sc-kubik/webosc/
+**** sc-kubik/webosc/
 
 Main Server folder.  Contains JavaScript files for running OSC on Node.js 
 
-**** config.json
+***** config.json
 
 A .json file holding the OSC and HTTP ports that are used. This file is loaded in =index.js=
 
-**** index.js
+***** index.js
 
 The main Node.js server. Here are the functions that connect the TiddlyWiki page with SuperCollider and vice versa.
-**** public/
+***** public/
      HTML, JavaScript and content material.
-***** index.html
+****** index.html
       The home page (rendered tiddlywiki page)
-***** PhotosGeorgia/
-****** georgia-web-selected/
+****** PhotosGeorgia/
+******* georgia-web-selected/
        Photos from Georgia.
-****** georgia-web-selected-thumbnails/
+******* georgia-web-selected-thumbnails/
        Thumbnails of the photos from Georgia.
-***** js/
-****** tiddlySocket.js
+****** js/
+******* tiddlySocket.js
        Contains a function that receives Socket.io messages from the server with information from SuperCollider, which alters the URL so that it contains a new tiddler
-***** videos/
+****** videos/
       Videos.
-***** georgia-mp3-cut/
+****** georgia-mp3-cut/
       Cut-ups from the Georgia interviews.
-*** piratebox/
+**** piratebox/
     PirateBox Server.
-**** chat.html
+***** chat.html
      The file containing the chat entries. It is loaded into the chatroom.
-**** pbChat.js
+***** pbChat.js
      Chat handling. Exports various functions that are called from the main server (e.g pbChat.post, pbChat.display etc).
-**** pbTemplates.js
+***** pbTemplates.js
      Exports HTML fragments that are used to create the visble web site.
-**** oscConf.json
+***** oscConf.json
      OSC ports.
-**** pbConfig.js
+***** pbConfig.js
      General configuration.
-**** piratebox.js
+***** piratebox.js
      The main server of piratebox. It consists of a series of functions that create the web page, handle the chat and the uploaded files. It calls upon the files pbChat.js, pbConfig.js, pbTemplates.js. We added a function receiving OSC messages from SuperCollider and creating chat posts from them, as well as a function that emits chat posts in OSC form.
-**** web/
+***** web/
      Material and client-side JavaScript.
-***** chat.js
+****** chat.js
       Handling of the chat form. We added functionality to receive and decode the URL parameters passed from TiddlyWiki links.
-**** incoming/
+***** incoming/
      Uploaded files.
-** secretschoolwiki/
+*** secretschoolwiki/
    Un-rendered version of the SecretSchool web page.
-*** index.html
+**** index.html
     The web page.
-*** pages/
+**** pages/
     Contains tiddlers and tiddlywiki.info file. Running and exporting tiddlywiki is done from here.
 
-* /home/pi/.config/SuperCollider
+** /home/pi/.config/SuperCollider
   SuperCollider files.
