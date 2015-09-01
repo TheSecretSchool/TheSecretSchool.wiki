@@ -1,13 +1,31 @@
 * =/home/pi/Dev/=
-  Main developing folder
+  
+Contains all source code except for TiddlyWiki customized js functions. 
+
 ** TheSecretSchool/
-   Main folder of the SecretSchool
+
+Main folder of the SecretSchool.  Contains: 
+
+- PirateBox
+- SCCubik (Node.js server for OSC communication between TiddlyWiki and SuperCollider).
+
+Not used: 
+
+Performigrations folder: Source of Performigrations TiddlyWiki.  Some Tiddlers or excerpted contents from these have been used in the Secret School wiki. 
+
+Files containing notes. 
+
 *** sc-kubik/webosc/
-    Main Server folder
+
+Main Server folder.  Contains JavaScript files for running OSC on Node.js 
+
 **** config.json
-     A .json file holding the OSC and HTTP ports that are used. This file is loaded in =index.js=
+
+A .json file holding the OSC and HTTP ports that are used. This file is loaded in =index.js=
+
 **** index.js
-     The main Node.js server. Here are the functions that connect the TiddlyWiki page with SuperCollider and vice versa.
+
+The main Node.js server. Here are the functions that connect the TiddlyWiki page with SuperCollider and vice versa.
 **** public/
      HTML, JavaScript and content material.
 ***** index.html
