@@ -1,4 +1,4 @@
-* /home/pi/Dev/
+* =/home/pi/Dev/=
   Main developing folder
 ** TheSecretSchool/
    Main folder of the SecretSchool
